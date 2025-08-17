@@ -11,3 +11,4 @@ docker-compose up --build
 - Web: http://localhost:3000/
 ```
 
+# ai-wellness-app
